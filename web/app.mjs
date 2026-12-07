@@ -145,6 +145,7 @@ async function main() {
     const rows = shelf(items, market, $("era").value, $("find").value),
       m = rows.find((x) => x.id === chosen) || rows[0],
       cart = baskets[market];
+    if (m) chosen = m.id;
     $("count").textContent = rows.length + " machines";
     $("feature").tabIndex = -1;
     $("picks").replaceChildren(
@@ -166,7 +167,7 @@ async function main() {
         b.setAttribute("aria-pressed", String(x === m));
         b.append(
           machine(x),
-          el("small", String(x.year)),
+          el("small", String(x.year) + (x.advert ? " · Newspaper ad" : "")),
           el("strong", x.name),
           el(
             "span",
@@ -237,7 +238,12 @@ async function main() {
       box(
         "div",
         "row",
-        link("Price source · " + m.publisher + " ↗", m.prices[market][1]),
+        link(
+          (m.advert ? "Open newspaper ad (PDF) · " : "Price source · ") +
+            m.publisher +
+            " ↗",
+          m.prices[market][1],
+        ),
         ...(m.further || []).map(([label, url]) => link(label + " ↗", url)),
         link("Find manuals ↗", "/manualshelf/?q=" + encodeURIComponent(m.name)),
         link("CPI source", "#sources"),
@@ -250,6 +256,17 @@ async function main() {
     );
     totals();
   }
+  function canadian(id, find) {
+    market = $("market").value = "CAD";
+    eras("");
+    $("find").value = find;
+    select(items.find((x) => x.id === id));
+  }
+  $("canada").onclick = () => canadian("vic-ca", "");
+  $("compare").onclick = () => {
+    canadian("m83", "Model 100 · 8K");
+    $("shelf").scrollIntoView({ block: "nearest" });
+  };
   $("market").onchange = () => {
     market = $("market").value;
     eras("");

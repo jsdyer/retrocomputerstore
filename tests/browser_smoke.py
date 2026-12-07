@@ -23,6 +23,13 @@ def exercise(page,url):
     page.fill('#budget','100')
     assert 'over budget' in page.inner_text('#bill')
     page.select_option('#market','CAD')
+    page.click('#canada')
+    assert '149' in page.inner_text('#feature')
+    page.click('#compare')
+    assert page.locator('#shelf button').count()==2
+    assert '1,099' in page.inner_text('#feature')
+    page.locator('#shelf button').last.click()
+    assert '399' in page.inner_text('#feature')
     page.fill('#find','mini')
     assert '629' in page.inner_text('#feature')
     page.click('#feature button')

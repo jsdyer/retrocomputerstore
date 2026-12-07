@@ -436,3 +436,20 @@ input::placeholder {
     gap: 0.5rem;
   }
 }
+.flyer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  background: #fff4d2;
+  color: #31182b;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-left: 6px solid #b52533;
+}
+.flyer strong {
+  font:
+    bold 1.34rem Georgia,
+    serif;
+}

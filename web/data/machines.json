@@ -96,6 +96,134 @@
     "approx": false
   },
   {
+    "id": "iii",
+    "name": "TRS-80 Model III · 16K",
+    "year": 1983,
+    "shape": "crt",
+    "note": "Computers and Communications on West Street in Corner Brook suggested adding cassette programs to the family machine.",
+    "publisher": "The Western Star · April 15, 1983",
+    "prices": {
+      "CAD": [
+        999,
+        "https://dai.mun.ca/pdfs/westernstar/WesternStar19830415.pdf#page=8"
+      ]
+    },
+    "approx": false,
+    "advert": true
+  },
+  {
+    "id": "iii-office",
+    "name": "TRS-80 Model III · business",
+    "year": 1983,
+    "shape": "crt",
+    "note": "The Corner Brook dealer advertised this business configuration beside its less expensive family model.",
+    "publisher": "The Western Star · April 15, 1983",
+    "prices": {
+      "CAD": [
+        2499,
+        "https://dai.mun.ca/pdfs/westernstar/WesternStar19830415.pdf#page=8"
+      ]
+    },
+    "approx": false,
+    "advert": true
+  },
+  {
+    "id": "coco",
+    "name": "TRS-80 Colour Computer · 16K",
+    "year": 1983,
+    "shape": "keys",
+    "note": "Radio Shack’s standard 26-3004 used the household television. The pictured display was extra.",
+    "publisher": "The Pilot · May 18, 1983",
+    "prices": {
+      "CAD": [
+        349,
+        "https://dai.mun.ca/pdfs/lewispilot/Pilot19830518.pdf#page=41"
+      ]
+    },
+    "approx": false,
+    "advert": true
+  },
+  {
+    "id": "coco-e",
+    "name": "TRS-80 Colour Computer · 16K Extended",
+    "year": 1983,
+    "shape": "keys",
+    "note": "Extended BASIC cost an extra C$150 over the standard machine in this flyer.",
+    "publisher": "The Pilot · May 18, 1983",
+    "prices": {
+      "CAD": [
+        499,
+        "https://dai.mun.ca/pdfs/lewispilot/Pilot19830518.pdf#page=41"
+      ]
+    },
+    "approx": false,
+    "advert": true
+  },
+  {
+    "id": "coco32",
+    "name": "TRS-80 Colour Computer · 32K Extended",
+    "year": 1983,
+    "shape": "keys",
+    "note": "The 26-3003 doubled memory again. A pair of joysticks was advertised separately for C$37.95.",
+    "publisher": "The Pilot · May 18, 1983",
+    "prices": {
+      "CAD": [
+        649,
+        "https://dai.mun.ca/pdfs/lewispilot/Pilot19830518.pdf#page=41"
+      ]
+    },
+    "approx": false,
+    "advert": true
+  },
+  {
+    "id": "four1",
+    "name": "TRS-80 Model 4 · one drive",
+    "year": 1983,
+    "shape": "crt",
+    "note": "Radio Shack listed the 64K single-drive 26-1068 alongside the dual-drive version.",
+    "publisher": "The Pilot · May 18, 1983",
+    "prices": {
+      "CAD": [
+        2499,
+        "https://dai.mun.ca/pdfs/lewispilot/Pilot19830518.pdf#page=41"
+      ]
+    },
+    "approx": false,
+    "advert": true
+  },
+  {
+    "id": "four2",
+    "name": "TRS-80 Model 4 · two drives",
+    "year": 1983,
+    "shape": "crt",
+    "note": "The second disk drive added C$500 to the 64K Model 4 in this ad.",
+    "publisher": "The Pilot · May 18, 1983",
+    "prices": {
+      "CAD": [
+        2999,
+        "https://dai.mun.ca/pdfs/lewispilot/Pilot19830518.pdf#page=41"
+      ]
+    },
+    "approx": false,
+    "advert": true
+  },
+  {
+    "id": "m83",
+    "name": "TRS-80 Model 100 · 8K",
+    "year": 1983,
+    "shape": "flat",
+    "note": "Portable model 26-3801 had a built-in LCD and modem. Compare the very same catalogue number in the 1985 Christmas sale.",
+    "publisher": "The Pilot · May 18, 1983",
+    "prices": {
+      "CAD": [
+        1099,
+        "https://dai.mun.ca/pdfs/lewispilot/Pilot19830518.pdf#page=41"
+      ]
+    },
+    "approx": false,
+    "advert": true
+  },
+  {
     "id": "mac",
     "name": "Apple Macintosh",
     "year": 1984,
@@ -126,6 +254,22 @@
     "approx": true
   },
   {
+    "id": "vic-ca",
+    "name": "Commodore VIC-20",
+    "year": 1984,
+    "shape": "keys",
+    "note": "The Bay advertised this special in Newfoundland beside cassette recorders and televisions. A data cassette unit was another C$49.",
+    "publisher": "The Compass · March 14, 1984",
+    "prices": {
+      "CAD": [
+        149,
+        "https://dai.mun.ca/pdfs/compass/Compass19840314.pdf#page=13"
+      ]
+    },
+    "approx": false,
+    "advert": true
+  },
+  {
     "id": "amiga",
     "name": "Commodore Amiga 1000",
     "year": 1985,
@@ -154,6 +298,86 @@
       ]
     },
     "approx": false
+  },
+  {
+    "id": "m85",
+    "name": "TRS-80 Model 100 · 8K",
+    "year": 1985,
+    "shape": "flat",
+    "note": "Radio Shack advertised catalogue number 26-3801 again for Christmas, C$700 below its 1983 Newfoundland ad.",
+    "publisher": "The Beacon · November 6, 1985",
+    "prices": {
+      "CAD": [
+        399,
+        "https://dai.mun.ca/pdfs/ganderbeacon/GanderBeacon19851106.pdf#page=25"
+      ]
+    },
+    "approx": false,
+    "advert": true
+  },
+  {
+    "id": "m24",
+    "name": "TRS-80 Model 100 · 24K",
+    "year": 1985,
+    "shape": "flat",
+    "note": "The 24K portable listed for C$300 more than the 8K version in the same Gander ad.",
+    "publisher": "The Beacon · November 6, 1985",
+    "prices": {
+      "CAD": [
+        699,
+        "https://dai.mun.ca/pdfs/ganderbeacon/GanderBeacon19851106.pdf#page=25"
+      ]
+    },
+    "approx": false,
+    "advert": true
+  },
+  {
+    "id": "cc2",
+    "name": "Colour Computer 2 · 16K Standard",
+    "year": 1985,
+    "shape": "keys",
+    "note": "Radio Shack’s Christmas sale brought the 16K Standard BASIC machine below C$90.",
+    "publisher": "The Beacon · November 6, 1985",
+    "prices": {
+      "CAD": [
+        89.95,
+        "https://dai.mun.ca/pdfs/ganderbeacon/GanderBeacon19851106.pdf#page=25"
+      ]
+    },
+    "approx": false,
+    "advert": true
+  },
+  {
+    "id": "cc2e",
+    "name": "Colour Computer 2 · 16K Extended",
+    "year": 1985,
+    "shape": "keys",
+    "note": "An extra C$10 bought Extended BASIC in this Gander Christmas sale.",
+    "publisher": "The Beacon · November 6, 1985",
+    "prices": {
+      "CAD": [
+        99.95,
+        "https://dai.mun.ca/pdfs/ganderbeacon/GanderBeacon19851106.pdf#page=25"
+      ]
+    },
+    "approx": false,
+    "advert": true
+  },
+  {
+    "id": "cc264",
+    "name": "Colour Computer 2 · 64K Extended",
+    "year": 1985,
+    "shape": "keys",
+    "note": "The 64K Extended BASIC version cost C$100 more than the 16K Extended model in the same advertisement.",
+    "publisher": "The Beacon · November 6, 1985",
+    "prices": {
+      "CAD": [
+        199.95,
+        "https://dai.mun.ca/pdfs/ganderbeacon/GanderBeacon19851106.pdf#page=25"
+      ]
+    },
+    "approx": false,
+    "advert": true
   },
   {
     "id": "next",

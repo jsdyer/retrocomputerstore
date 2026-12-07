@@ -1,7 +1,7 @@
 {
   "id": "retrocomputerstore",
   "title": "Retro Computer Store",
-  "description": "Shop a shelf of vintage computers at their original US prices. Set a budget, pick machines and see the bill in inflation-adjusted dollars.",
+  "description": "Shop vintage computers at documented Canadian and US prices. Browse Newfoundland newspaper ads, set a budget and adjust your order for inflation.",
   "category": "projects",
   "tags": [
     "retro",
@@ -21,6 +21,6 @@
   "access": "browser",
   "data_info": {
     "mode": "reference",
-    "detail": "Historical US prices from museum records and manufacturers, with US Bureau of Labor Statistics inflation data."
+    "detail": "Period newspaper ads, manufacturer and museum prices, Statistics Canada and US Bureau of Labor Statistics CPI."
   }
 }
