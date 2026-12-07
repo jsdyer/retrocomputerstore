@@ -238,8 +238,14 @@ async function main() {
         "div",
         "row",
         link("Price source · " + m.publisher + " ↗", m.prices[market][1]),
+        ...(m.further || []).map(([label, url]) => link(label + " ↗", url)),
         link("Find manuals ↗", "/manualshelf/?q=" + encodeURIComponent(m.name)),
         link("CPI source", "#sources"),
+      ),
+      el(
+        "p",
+        "Find manuals opens Manual Shelf and searches the Internet Archive for this model name.",
+        "sub gap",
       ),
     );
     totals();

@@ -10,13 +10,13 @@ Start with the US$595 Commodore 64, add it to an imaginary order and change the 
 
 ## Sources and interpretation
 
-The reference shelf covers 21 machines from 1971–2007. Each record links to its price source, including the Computer History Museum timeline, IBM History, the Stanford archive and Apple Newsroom. The dates identify the particular quote or configuration. Silhouettes are original CSS illustrations. The order contains at most one of each item. Source currencies stay separate. Each line rounds to cents after multiplying the historical price by the base index divided by the price-year index. Approximate source amounts carry through to the total. These are purchasing power estimates, with no resale or availability claims.
+The reference shelf covers 21 machines from 1971–2007. Each record links to its price source, including the Computer History Museum timeline, IBM’s August 1981 press release (archived by DOS History), IBM History, the Stanford archive and Apple Newsroom. The dates identify the particular quote or configuration. Silhouettes are original CSS illustrations. The order contains at most one of each item. Source currencies stay separate. Each line rounds to cents after multiplying the historical price by the base index divided by the price-year index. Approximate source amounts carry through to the total. These are purchasing power estimates, with no resale or availability claims.
 
 US data in web/data/cpi.json come from [BLS](https://download.bls.gov/pub/time.series/cu/cu.data.1.AllItems), series CUUR0000SA0, period M13. Canadian data in canada.json come from [Statistics Canada](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000501), vector v41693271, under the Statistics Canada Open Licence. Both are annual national all-items averages through 2025.
 
 ## Expand or customize
 
-Add a unique id, name, quote year, existing CSS shape, original note, publisher, approximate flag (approx) and market-specific [number, source URL] pairs in web/data/machines.json. Verify the linked configuration. Add a silhouette in web/style.css for a new shape. Update both country index files from the series above before changing the common base year in web/data/settings.json and the method note. Edit example, picks, currency and budget there. Historical prices require editorial verification and have no automatic import.
+Add a unique id, name, quote year, existing CSS shape, original note, publisher, approximate flag (approx) and market-specific [number, source URL] pairs in web/data/machines.json. Verify the linked configuration. An optional further list holds additional [label, URL] references. Add a silhouette in web/style.css for a new shape. Update both country index files from the series above before changing the common base year in web/data/settings.json and the method note. Edit example, picks, currency and budget there. Historical prices require editorial verification and have no automatic import.
 
 ## Build, test and publish
 
@@ -34,4 +34,4 @@ Commit the reviewed inputs, source, tests, tool.json and this guide. Push main w
 
 ## Privacy
 
-No account, ads or saved profiles. Controls run in the browser. A shared link can include selections in its fragment. The shared counter receives aggregate tool events without the entered values. Following a source or related search opens its destination.
+No account, ads or saved profiles. Controls run in the browser. A shared link can include selections in its fragment. The shared counter receives aggregate tool events without the entered values. The manuals link opens Manual Shelf, which sends the published model name to Internet Archive.

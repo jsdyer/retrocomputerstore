@@ -65,14 +65,20 @@
     "year": 1981,
     "shape": "crt",
     "note": "The entry price bought 16 KB of memory and no disk drive. The illustration suggests a desk setup.",
-    "publisher": "IBM History",
+    "publisher": "IBM announcement, archived PDF p. 1",
     "prices": {
       "USD": [
         1565,
-        "https://www.ibm.com/history/personal-computer"
+        "https://doshistory.exp-soft.de/doc/infos/pcpressibm5150.pdf#page=1"
       ]
     },
-    "approx": false
+    "approx": false,
+    "further": [
+      [
+        "IBM History",
+        "https://www.ibm.com/history/personal-computer"
+      ]
+    ]
   },
   {
     "id": "c64",

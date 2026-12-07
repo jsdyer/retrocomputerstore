@@ -14,6 +14,10 @@ def exercise(page,url):
     assert page.title() and page.locator('link[rel=canonical]').count()==1
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
     assert 'Commodore 64' in page.inner_text('#feature')
+    page.fill('#find','5150')
+    assert page.locator('#feature a[href*="pcpressibm5150.pdf"]').count()==1
+    assert 'Internet Archive' in page.inner_text('#feature')
+    page.fill('#find','Commodore 64')
     page.click('#feature button')
     assert '1,985.04' in page.inner_text('#bill')
     page.fill('#budget','100')
