@@ -1,21 +1,42 @@
-import test from 'node:test';
-import assert from 'node:assert/strict';
-import { cleanLines } from '../web/model.mjs';
-test('trims, removes blanks and preserves first-seen order', () => {
-  assert.deepEqual(cleanLines('  Halifax\nLangley\nHalifax\n\nVancouver  '), {
-    text: 'Halifax\nLangley\nVancouver', count: 3, removed: 1,
-  });
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+const read = (name) =>
+  JSON.parse(
+    readFileSync(new URL("../web/data/" + name + ".json", import.meta.url)),
+  );
+import { adjusted, order, bill, shelf } from "../web/model.mjs";
+test("market and price year are explicit", () => {
+  const rows = read("machines"),
+    us = read("cpi"),
+    ca = read("canada");
+  assert.equal(new Set(rows.map((r) => r.id)).size, rows.length);
+  for (const r of rows)
+    for (const [m, [price, url]] of Object.entries(r.prices)) {
+      assert.ok(price > 0 && url.startsWith("https://"));
+      assert.ok(adjusted(r, m, m === "CAD" ? ca : us, 2025) > 0);
+    }
+  assert.equal(
+    adjusted(
+      rows.find((r) => r.id === "c64"),
+      "USD",
+      us,
+      2025,
+    ),
+    1985.04,
+  );
+  assert.deepEqual(
+    order(["c64", "mini", "mini"], rows, "CAD").map((r) => r.id),
+    ["mini"],
+  );
 });
-test('supports Windows and old Mac line endings', () => {
-  assert.equal(cleanLines('a\r\nb\ra').text, 'a\nb');
+test("new machines use the same real-dollar budget", () => {
+  const a = {
+    id: "extra",
+    year: 1981,
+    name: "Extra",
+    prices: { USD: [100, "link"] },
+  };
+  assert.equal(shelf([a], "USD", 1980, "extra")[0], a);
+  assert.equal(bill([a], "USD", { 1981: 2, 2000: 6 }, 2000), 300);
 });
-test('empty text and whitespace produce an empty result', () => {
-  assert.deepEqual(cleanLines(' \n\t'), { text: '', count: 0, removed: 0 });
-});
-test('preserves case and Unicode', () => {
-  assert.equal(cleanLines('Québec\nquébec\n東京\nQuébec').text, 'Québec\nquébec\n東京');
-});
-test('treats markup as ordinary text', () => {
-  assert.equal(cleanLines('<script>alert(1)</script>\n<script>alert(1)</script>').text, '<script>alert(1)</script>');
-});
-test('rejects non-text input', () => { assert.throws(() => cleanLines(null), TypeError); });

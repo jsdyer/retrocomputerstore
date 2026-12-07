@@ -1,0 +1,333 @@
+[
+  {
+    "id": "kenbak",
+    "name": "Kenbak-1",
+    "year": 1971,
+    "shape": "panel",
+    "note": "An early teaching computer with 256 bytes of memory. Switches and lights served as the interface.",
+    "publisher": "Computer History Museum",
+    "prices": {
+      "USD": [
+        750,
+        "https://www.computerhistory.org/timeline/1971/#169ebbe2ad45559efbc6eb35720a58a7"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "altair",
+    "name": "MITS Altair 8800",
+    "year": 1975,
+    "shape": "panel",
+    "note": "The kit price here includes the case. The museum also records a $297 version. Assembly was part of the experience.",
+    "publisher": "Computer History Museum",
+    "prices": {
+      "USD": [
+        395,
+        "https://www.computerhistory.org/timeline/1975/#169ebbe2ad45559efbc6eb35720f5e0c"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "trs",
+    "name": "Radio Shack TRS-80",
+    "year": 1977,
+    "shape": "crt",
+    "note": "The original Z80 desktop put a computer on the shelves of a neighbourhood electronics chain.",
+    "publisher": "Computer History Museum",
+    "prices": {
+      "USD": [
+        599.95,
+        "https://www.computerhistory.org/timeline/1977/#169ebbe2ad45559efbc6eb3572042285"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "osborne",
+    "name": "Osborne 1",
+    "year": 1981,
+    "shape": "carry",
+    "note": "Two floppy drives flanked a five-inch screen. The bundled software came along for the ride, as did 24 pounds of hardware.",
+    "publisher": "Computer History Museum",
+    "prices": {
+      "USD": [
+        1795,
+        "https://www.computerhistory.org/timeline/1981/#169ebbe2ad45559efbc6eb35720142df"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "ibm",
+    "name": "IBM PC 5150",
+    "year": 1981,
+    "shape": "crt",
+    "note": "The entry price bought 16 KB of memory and no disk drive. The illustration suggests a desk setup.",
+    "publisher": "IBM History",
+    "prices": {
+      "USD": [
+        1565,
+        "https://www.ibm.com/history/personal-computer"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "c64",
+    "name": "Commodore 64",
+    "year": 1982,
+    "shape": "keys",
+    "note": "The keyboard housed the computer. Its 64 KB of RAM gave the machine its name. Bring a display.",
+    "publisher": "Computer History Museum",
+    "prices": {
+      "USD": [
+        595,
+        "https://www.computerhistory.org/timeline/1982/#169ebbe2ad45559efbc6eb357202f394"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "mac",
+    "name": "Apple Macintosh",
+    "year": 1984,
+    "shape": "mac",
+    "note": "The original 128K Macintosh came with a mouse, keyboard and built-in monochrome screen. See the January announcement for the introductory software offer.",
+    "publisher": "Apple announcement at Stanford",
+    "prices": {
+      "USD": [
+        2495,
+        "https://web.stanford.edu/dept/SUL/sites/mac/primary/docs/pr1.html"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "at",
+    "name": "IBM PC/AT",
+    "year": 1984,
+    "shape": "crt",
+    "note": "The museum gives an approximate selling price for the AT. Its floppy drives could handle higher-density disks.",
+    "publisher": "Computer History Museum",
+    "prices": {
+      "USD": [
+        4000,
+        "https://www.computerhistory.org/timeline/1984/#169ebbe2ad45559efbc6eb35720ebd40"
+      ]
+    },
+    "approx": true
+  },
+  {
+    "id": "amiga",
+    "name": "Commodore Amiga 1000",
+    "year": 1985,
+    "shape": "crt",
+    "note": "The quoted price excludes the monitor. The designers left signatures inside the case.",
+    "publisher": "Computer History Museum",
+    "prices": {
+      "USD": [
+        1295,
+        "https://www.computerhistory.org/timeline/1985/#169ebbe2ad45559efbc6eb357206a643"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "turbo",
+    "name": "PC’s Limited Turbo PC",
+    "year": 1985,
+    "shape": "crt",
+    "note": "Michael Dell’s early company sold this IBM-compatible desktop directly to customers.",
+    "publisher": "Computer History Museum",
+    "prices": {
+      "USD": [
+        795,
+        "https://www.computerhistory.org/timeline/1985/#169ebbe2ad45559efbc6eb35720cfdc1"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "next",
+    "name": "NeXT Cube",
+    "year": 1988,
+    "shape": "cube",
+    "note": "The museum records this base price for the black workstation unveiled by Steve Jobs.",
+    "publisher": "Computer History Museum",
+    "prices": {
+      "USD": [
+        6500,
+        "https://www.computerhistory.org/timeline/1988/#169ebbe2ad45559efbc6eb357201007e"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "laser",
+    "name": "Laser 128",
+    "year": 1988,
+    "shape": "keys",
+    "note": "VTech built a compact Apple II compatible. The date follows the museum timeline entry.",
+    "publisher": "Computer History Museum",
+    "prices": {
+      "USD": [
+        479,
+        "https://www.computerhistory.org/timeline/1988/#169ebbe2ad45559efbc6eb3572067dc7"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "portable",
+    "name": "Macintosh Portable",
+    "year": 1989,
+    "shape": "laptop",
+    "note": "An active-matrix display and a trackball went into this battery-powered portable Macintosh.",
+    "publisher": "Computer History Museum",
+    "prices": {
+      "USD": [
+        6500,
+        "https://www.computerhistory.org/timeline/1989/#169ebbe2ad45559efbc6eb357200dae2"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "bondi",
+    "name": "iMac G3",
+    "year": 1998,
+    "shape": "bondi",
+    "note": "Approximate museum price for the Bondi Blue all-in-one with a 233 MHz G3.",
+    "publisher": "Computer History Museum",
+    "prices": {
+      "USD": [
+        1300,
+        "https://www.computerhistory.org/timeline/1998/#169ebbe2ad45559efbc6eb35720b6348"
+      ]
+    },
+    "approx": true
+  },
+  {
+    "id": "clam",
+    "name": "iBook G3",
+    "year": 2000,
+    "shape": "clam",
+    "note": "The February 2000 revision retained the colourful clamshell. This is the standard model in that announcement.",
+    "publisher": "Apple Newsroom",
+    "prices": {
+      "USD": [
+        1599,
+        "https://www.apple.com/newsroom/2000/02/16Apple-Enhances-iBook-Line/"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "ice",
+    "name": "iBook 500 MHz",
+    "year": 2001,
+    "shape": "laptop",
+    "note": "Apple traded the clamshell for a white enclosure. This is the entry CD-ROM configuration.",
+    "publisher": "Apple Newsroom",
+    "prices": {
+      "USD": [
+        1299,
+        "https://www.apple.com/newsroom/2001/05/01Apple-Unveils-All-New-iBook/"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "lamp",
+    "name": "iMac G4",
+    "year": 2002,
+    "shape": "lamp",
+    "note": "A 15-inch flat panel sits on an adjustable arm above the computer. This price is for the entry configuration.",
+    "publisher": "Apple Newsroom",
+    "prices": {
+      "USD": [
+        1299,
+        "https://www.apple.com/newsroom/2002/01/07Apple-Unveils-the-New-iMac/"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "mini",
+    "name": "Mac mini",
+    "year": 2005,
+    "shape": "mini",
+    "note": "The first Mac mini used a G4 processor. Its starting price assumes you supply the screen, keyboard and mouse.",
+    "publisher": "Apple Newsroom",
+    "prices": {
+      "USD": [
+        499,
+        "https://www.apple.com/newsroom/2005/01/11Apple-Introduces-Mac-mini/"
+      ],
+      "CAD": [
+        629,
+        "https://www.apple.com/ca/newsroom/2005/01/11Apple-Introduces-Mac-mini/"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "pro",
+    "name": "MacBook Pro",
+    "year": 2006,
+    "shape": "laptop",
+    "note": "The January announcement priced the first 15-inch Intel MacBook Pro in two configurations. This is the lower price.",
+    "publisher": "Apple Newsroom",
+    "prices": {
+      "USD": [
+        1999,
+        "https://www.apple.com/newsroom/2006/01/10Apple-Introduces-MacBook-Pro/"
+      ],
+      "CAD": [
+        2299,
+        "https://www.apple.com/ca/newsroom/2006/01/10Apple-Introduces-MacBook-Pro/"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "book",
+    "name": "MacBook",
+    "year": 2006,
+    "shape": "laptop",
+    "note": "The white entry model in the May announcement has a 13-inch widescreen display and an Intel Core Duo.",
+    "publisher": "Apple Newsroom",
+    "prices": {
+      "USD": [
+        1099,
+        "https://www.apple.com/newsroom/2006/05/16Apple-Unveils-New-MacBook-Featuring-Intel-Core-Duo-Processors/"
+      ],
+      "CAD": [
+        1249,
+        "https://www.apple.com/ca/newsroom/2006/05/16Apple-Unveils-New-MacBook-Featuring-Intel-Core-Duo-Processors/"
+      ]
+    },
+    "approx": false
+  },
+  {
+    "id": "alu",
+    "name": "Aluminium iMac",
+    "year": 2007,
+    "shape": "flat",
+    "note": "The entry 20-inch aluminium and glass model from the August announcement.",
+    "publisher": "Apple Newsroom",
+    "prices": {
+      "USD": [
+        1199,
+        "https://www.apple.com/newsroom/2007/08/07Apple-Unveils-New-iMac/"
+      ],
+      "CAD": [
+        1299,
+        "https://www.apple.com/ca/newsroom/2007/08/07Apple-Unveils-New-iMac/"
+      ]
+    },
+    "approx": false
+  }
+]

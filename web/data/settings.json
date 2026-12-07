@@ -1,0 +1,13 @@
+{
+  "example": "c64",
+  "currency": "USD",
+  "budget": 2500,
+  "base": 2025,
+  "picks": [
+    "c64",
+    "mac",
+    "amiga",
+    "bondi",
+    "mini"
+  ]
+}

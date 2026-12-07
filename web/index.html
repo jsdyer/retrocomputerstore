@@ -1,40 +1,25 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
-  {{VISIT_COUNTER}}
-</head>
-<body data-tool-id="{{TOOL_ID}}">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
-      </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
-    </section>
-    <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
-  </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
-</body>
-</html>
+<html lang="en-CA" data-theme="custom"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{DESCRIPTION}}"><meta name="referrer" content="no-referrer">
+<title>Vintage computer prices and inflation calculator | Retro Computer Store · CoolCode</title>
+<link rel="icon" href="./mark.svg" type="image/svg+xml"><link rel="stylesheet" href="./common.css"><link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>{{VISIT_COUNTER}}
+</head><body data-tool-id="{{TOOL_ID}}">
+<a class="skip" href="#main">Skip to content</a>
+<header><a href="https://coolcode.ca/"><img src="./mark.svg" width="33" height="33" alt="">CoolCode.ca</a><nav><a href="#sources">Sources &amp; method</a> &nbsp; <a href="{{SOURCE_URL}}">GitHub ↗</a></nav></header>
+<main id="main"><div class="intro"><div class="kicker">✦ &nbsp; Computer department &nbsp; / &nbsp; Historical price catalogue</div><h1>{{TITLE}}</h1><p>{{DESCRIPTION}}</p>{{COMMITMENTS}}</div>
+<p id="loading" role="status">Loading the collection…</p><noscript>Enable JavaScript for the interactive controls. The sources and worked example are below.</noscript>
+<div id="work" hidden><div class="controls"><label>Search machines<input type="search" id="find" placeholder="Commodore, Apple, IBM…"></label><label>Original market<select id="market"><option value="USD">United States · USD</option><option value="CAD">Canada · CAD</option></select></label><label>Catalogue era<select id="era"></select></label><label>Price labels<select id="basis"><option value="then">Period price</option><option value="base">Adjusted price</option></select></label></div>
+<div class="row" id="picks"></div>
+<div class="split gap"><div><section id="feature" aria-live="polite"></section><div class="row gap"><h2 class="grow">On the shelf</h2><span id="count"></span></div><div id="shelf"></div></div>
+<aside class="panel cart"><div class="eyebrow">Your imaginary order</div><h2>At the counter</h2><p id="budgethint"></p><label>Spending limit<input id="budget" type="number" min="0" max="100000000" step="any" inputmode="decimal"></label><div id="bill" aria-live="polite"></div><button id="clear">Empty order</button><p class="sub gap">Mix machines from any year for fun. The counter puts everything in the same year’s dollars. Switching markets starts a separate order.</p></aside></div>
+<div class="actions"><button id="share">Copy link to this view</button><button id="print">Print</button><span id="shared" role="status"></span></div></div>
+<!-- common-use-links -->
+<section id="sources"><h2>Sources and method</h2><p>Browse a selection of documented prices. For example, the <a href="https://www.computerhistory.org/timeline/1982/">Computer History Museum</a> records US$595 for the Commodore 64. Choose a machine for its original reference and a link into Manual Shelf. Drawings are simplified and can show accessories sold separately.</p>
+<p>The year identifies the quoted model, announcement or museum entry. A machine may have appeared earlier in a different configuration. Prices vary by bundle. Approximate prices stay marked. These figures exclude extra taxes and accessories. They say nothing about resale value.</p>
+<p>US prices use the <a href="https://download.bls.gov/pub/time.series/cu/cu.data.1.AllItems">Bureau of Labor Statistics CPI-U, CUUR0000SA0, M13</a>. The Canadian shelf uses published Canadian prices and <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000501">Statistics Canada all-items CPI, v41693271</a>, adapted under the <a href="https://www.statcan.gc.ca/en/reference/licence">Statistics Canada Open Licence</a>. Each calculation uses the annual index for its own country. There is no currency conversion.</p>
+<p>Adjusted prices show general buying power in 2025 dollars. Each line rounds to cents before the counter adds it. The US 2025 CPI annual average reflects the months available to BLS. Your order is a simulation. No purchases are possible.</p>
+<p>Selections stay in this tab. A copied link includes your selection after the #. CoolCode counts aggregate visits. Source links open the publisher’s site.</p></section>
+<nav class="row gap" aria-label="Related tools"><a href="/manualshelf/">Browse old manuals</a><a href="/yesterdaysgroceries/">Shop for historical groceries</a></nav></main>
+<footer><span>By Jeffrey Dyer · <a href="https://coolcode.ca/">CoolCode.ca</a></span><a href="{{SOURCE_URL}}/tree/main/web/data">Data files on GitHub</a>{{ISSUE_LINK}}</footer></body></html>
