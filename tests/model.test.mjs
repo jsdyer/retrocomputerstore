@@ -40,3 +40,10 @@ test("new machines use the same real-dollar budget", () => {
   assert.equal(shelf([a], "USD", 1980, "extra")[0], a);
   assert.equal(bill([a], "USD", { 1981: 2, 2000: 6 }, 2000), 300);
 });
+
+test("common model codes find a single matching machine", () => {
+  for (const name of ["C64", "c-64", "C 64", "Commodore 64"]) {
+    assert.deepEqual(shelf(read("machines"), "USD", "", name).map(row => row.id), ["c64"]);
+  }
+  assert.deepEqual(shelf(read("machines"), "USD", "1970", "C64"), []);
+});

@@ -4,13 +4,15 @@ export function adjusted(m, market, cpi, base) {
   );
 }
 export function shelf(items, market, era, query) {
+  const search = query.trim().toLowerCase();
+  const compact = search.replace(/[ -]/g, "");
   return items.filter(
     (m) =>
       m.prices[market] &&
       (!era || Math.floor(m.year / 10) * 10 === +era) &&
-      (m.name + " " + m.year + " " + m.note)
+      ((compact && m.id.toLowerCase() === compact) || (m.name + " " + m.year + " " + m.note)
         .toLowerCase()
-        .includes(query.trim().toLowerCase()),
+        .includes(search)),
   );
 }
 export function order(ids, items, market) {

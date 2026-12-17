@@ -35,3 +35,5 @@ Commit the reviewed inputs, source, tests, tool.json and this guide. Push main w
 ## Privacy
 
 No account, ads or saved profiles. Controls run in the browser. A shared link can include selections in its fragment. The shared counter receives aggregate tool events without the entered values. The manuals link opens Manual Shelf, which sends the published model name to Internet Archive.
+
+Search by a full name or an exact model code such as **C64**. Spaces and hyphens in that code are optional. The market and decade still apply.

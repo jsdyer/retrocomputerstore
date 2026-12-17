@@ -17,6 +17,9 @@ def exercise(page,url):
     page.fill('#find','5150')
     assert page.locator('#feature a[href*="pcpressibm5150.pdf"]').count()==1
     assert 'Internet Archive' in page.inner_text('#feature')
+    page.fill('#find','C64')
+    assert page.inner_text('#count') == '1 machine'
+    assert 'Commodore 64' in page.inner_text('#feature')
     page.fill('#find','Commodore 64')
     page.click('#feature button')
     assert '1,985.04' in page.inner_text('#bill')

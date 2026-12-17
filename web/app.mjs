@@ -146,7 +146,7 @@ async function main() {
       m = rows.find((x) => x.id === chosen) || rows[0],
       cart = baskets[market];
     if (m) chosen = m.id;
-    $("count").textContent = rows.length + " machines";
+    $("count").textContent = rows.length + (rows.length === 1 ? " machine" : " machines");
     $("feature").tabIndex = -1;
     $("picks").replaceChildren(
       el("span", "Jump to"),
